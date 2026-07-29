@@ -22,11 +22,11 @@ var doc=document,flower=doc.querySelector('.flower'),petalPartMarkup='<div class
   
   // Followers - Cambiar mensajes
   const messages = [
-    'Esta flor es para ti',
-    'Te quiero mucho',
-    'Gracias por todo',
-    '¡Eres especial!',
-    '¡Feliz dia ❤️!'
+    'Esta flor es para ti bebe trinkritita ',
+    'Te amo muchotote de aqui ala luna y al sol a pasitos de huron ',
+    'Gracias por todo mi amor minioninibananini te amo',
+    '¡Eres mi bebe tikitita !',
+    '¡Feliz 1 año y 9 dias mi amor❤️!'
   ];
   
   var wrapper = document.querySelector('.wrapper');
